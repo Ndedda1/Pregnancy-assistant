@@ -1,0 +1,8 @@
+timestamp,role,gestational_age,trimester,bleeding,severe_headache,blurred_vision,convulsions,fever,reduced_fetal_movement,swelling,nausea,fatigue,abdominal_pain,urinary_issues
+2026-01-30 13:40:30,Doctor,5,First trimester,yes,no,no,yes,yes,no,no,no,no,no,no
+2026-01-30 13:47:42,Doctor,12,First trimester,yes,no,no,yes,no,no,no,no,no,no,no
+2026-01-30 14:02:40,Doctor,15,Second trimester,yes,no,no,yes,no,no,no,no,yes,no,no
+2026-01-30 14:10:14,Doctor,15,Second trimester,yes,no,no,yes,no,no,no,no,no,no,no
+2026-01-30 14:36:31,Doctor,15,Second trimester,18,yes,no,no,no,no,no,yes,no,yes,no,no
+2026-01-30 15:30:54,Doctor,15,Second trimester,80,yes,no,no,yes,no,yes,yes,no,no,no,no
+2026-01-30 15:32:44,Doctor,15,Second trimester,80,yes,no,no,yes,no,yes,yes,no,no,no,no
